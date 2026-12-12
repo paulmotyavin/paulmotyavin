@@ -11,4 +11,4 @@
 - [Тестирование](https://github.com/paulmotyavin/software-testing) — тест-планы, тест-кейсы, отчёты о дефектах, MSTest, JUnit и JMeter.
 - [Инженерные практикумы](https://github.com/paulmotyavin/engineering-labs) — SQL, Docker, CI, мониторинг, Linux, сети, Arduino и анализ данных.
 
-В последнее время в основном работаю с Python, Telegram Bot API, базами данных и автоматизацией. Во время учёбы также писал приложения на Kotlin и C#, работал с Java, Flutter и веб-технологиями.
+В последнее время в основном работаю с Python, PostgreSQL, SQLAlchemy, Telegram Bot API и автоматизацией. Во время учёбы также писал приложения на Kotlin и C#, работал с Java, Flutter, SQL Server и веб-технологиями.
