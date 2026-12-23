@@ -1,14 +1,16 @@
 # Павел Мотявин
 
-В 2025 году окончил Московский приборостроительный техникум РЭУ им. Г. В. Плеханова по специальности «Информационные системы и программирование» (09.02.07).
+Разрабатываю Telegram-ботов и API на Python. aiogram, FastAPI, Django REST Framework, SQLAlchemy, PostgreSQL. Рассматриваю junior-позиции в backend-разработке и QA.
 
-Занимаюсь программированием с 2022 года. На GitHub собраны мои учебные и самостоятельные работы, а также описания проектов, которые я разрабатывал по запросу и сопровождал. Сейчас рассматриваю стажировки и начальные позиции в разработке и тестировании.
+За время учёбы и самостоятельных проектов работал с разными технологиями. Сейчас больше всего интересует Python, но я открыт к другим направлениям в IT и готов учиться на реальных задачах.
 
-## Работы
+## Проекты
 
-- [Портфолио](https://github.com/paulmotyavin/portfolio) — каталог проектов, их назначение и мой вклад.
-- [Учебные проекты](https://github.com/paulmotyavin/academic-projects) — диплом, курсовые и самостоятельный сайт. Исходники, документация и скриншоты.
-- [Тестирование](https://github.com/paulmotyavin/software-testing) — тест-планы, тест-кейсы, отчёты о дефектах, MSTest, JUnit и JMeter.
-- [Инженерные практикумы](https://github.com/paulmotyavin/engineering-labs) — SQL, Docker и Docker Compose, GitHub Actions, мониторинг, Linux, сети, Arduino и анализ данных.
+- [Портфолио](https://github.com/paulmotyavin/portfolio)
+- [ДоброДел](https://github.com/paulmotyavin/academic-projects/tree/main/dobrodel) · дипломный проект: GraphQL API, Telegram-бот и Android-приложение
+- [C# и C++](https://github.com/paulmotyavin/portfolio#c-и-c) · консольные и WPF-приложения, системное программирование
+- [Тестирование](https://github.com/paulmotyavin/software-testing) · тест-кейсы, баг-репорты, JMeter, MSTest и JUnit
 
-В последнее время в основном работаю с Python, PostgreSQL, SQLAlchemy и Telegram Bot API. Для развёртывания приложений использую Docker и GitHub Actions. Во время учёбы также писал приложения на Kotlin и C#, работал с Java, Flutter, SQL Server и веб-технологиями.
+[Учебные проекты](https://github.com/paulmotyavin/academic-projects) · [DevOps, Linux, сети и базы данных](https://github.com/paulmotyavin/engineering-labs)
+
+Окончил Московский приборостроительный техникум РЭУ им. Г. В. Плеханова в 2025 году, техник-программист (09.02.07).
